@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 AuraMetrics — Premium Social Media Analytics Website
 
 A production-ready enterprise social media analytics dashboard built with **React**, **TypeScript**, **Tailwind CSS**, and **Supabase**.
@@ -98,3 +99,6 @@ Upload the generated `dist/` directory or link your GitHub repository.
 >>>>
 >>>
 >>
+=======
+# SocialMediaDashboard
+>>>>>>> 4e8493e22824696755ea6fe747af8a689829d825
